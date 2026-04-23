@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+const product = [
+    {name:"computer", category:"electronics", price: 200000, quantity: 5, ministocklevel: 10},
+    {name:"mobile", category:"electronics", price: 50000, quantity: 20, ministocklevel: 15},
+    {name:"shirt", category:"clothing", price: 2000, quantity: 50, ministocklevel: 30},
+    {name:"jeans", category:"clothing", price: 3000, quantity: 40, ministocklevel: 25}
+];
+
+function gettotalvalue(product){
+    return product.price * product.quantity;
+}
+
+console.log(gettotalvalue(product[0]));
+console.log(gettotalvalue(product[1]));
+console.log(gettotalvalue(product[2]));
+console.log(gettotalvalue(product[3]));
+
+
+
+function getdiscountedprice(product)//discount by 15%
+{
+    return product.price * 0.85;
+}
+
+console.log(getdiscountedprice(product[1]));
+
+
+function getStatus(product) {
+    if (product.quantity === 0) {
+        return "OUT OF STOCK";
+    } 
+    else if (product.quantity < product.minStockLevel) {
+        return "LOW STOCK";
+    } 
+    else if (product.quantity <= 50) {
+        return "Healthy";
+    } 
+    else {
+        return "Well stocked";
+    }
+}
+
+console.log(getStatus(product[0]));
+console.log(getStatus(product[1]));
+console.log(getStatus(product[2]));
+console.log(getStatus(product[3]));
+
+
+//Use forEach to loop over your products array. Inside the loop, call all three functions and print a one-line summary for each product.
+product.forEach((item) => {
+    console.log(
+        
+    ` ${item.name}|
+    ` + `total value: ${gettotalvalue(item)} | `
+    + `discounted price: ${getdiscountedprice(item)} | `
+    + `status: ${getstatus(item)} | `
+    
+    )
+});
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>
