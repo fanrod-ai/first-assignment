@@ -7,7 +7,7 @@
 </head>
 <body>
     <script>
-//question 1 
+ 
 let food = "Indomie Noodles";
 let category = "Food";
 let quantity = 20;
@@ -19,23 +19,14 @@ console.log(category)
 console.log(quantity);
 console.log(typeof price);
 console.log(instock);
-//questiogit n 2
+
 console.log(`${food} (${category})- ${price} FRW Per Unit`);
 console.log(`${quantity} units in stock: ${instock}`); 
 console.log(`Total value: ${price} FRW`);
 
-
-
-//3. Perform comparisons and print results
 console.log(price >  10000);
 console.log(quantity === 20);
 console.log(quantity != 0);
-console.log('Remaining units after splitting between 3 shops: ' + (quantity % 3)); // Assuming each shop gets 5 units
-console.log(' A 10% tax is added to the price. final price: ' + (price * 0.10) + ' FRW');
-
-
-//4. Use conditional statements to check stock le
-
 
 if (quantity === 0) {
     console.log("CRITICAL: Out of stock. Reorder immediately.");
@@ -46,10 +37,6 @@ if (quantity === 0) {
 } else {
     console.log("FULL: Warehouse well stocked.");
 }
-
-// quantity = 0 → CRITICAL: Out of stock. Reorder immediately.
-// quantity = 5 → WARNING: Low stock. Consider reordering.
-// quantity = 100 → FULL: Warehouse well stocked.
 
 
 
