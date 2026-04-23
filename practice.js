@@ -1,13 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <script>
- 
+
 let food = "Indomie Noodles";
 let category = "Food";
 let quantity = 20;
@@ -66,6 +57,3 @@ product.price = product.price * 0.8;
 console.log(`New discounted price: ${product.price} RWF`);
 
 
-    </script>
-</body>
-</html>
